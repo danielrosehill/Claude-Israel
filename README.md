@@ -1,6 +1,10 @@
 # Claude Israel
 
+[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Start-Here)
+
 ![Claude Israel banner](assets/banner.png)
+
+**Last Updated:** October 2026
 
 An index of people, companies, and projects building with [Claude](https://claude.ai) — including Claude Code — in Israel.
 
@@ -52,7 +56,7 @@ Individual Claude Agent Skills targeting Israeli services and data.
 
 ## MCP Servers
 
-For Israeli MCP servers usable with Claude and Claude Code, see the main index: [Israeli-AI-Tools-And-Utilities](https://github.com/danielrosehill/Israeli-AI-Tools-And-Utilities) — maintained as the single source of truth for Israeli MCPs to avoid duplication.
+For Israeli MCP servers usable with Claude and Claude Code, see the main index: [Israeli-AI-Tools-And-Utilities](https://github.com/danielrosehill/Israeli-AI) — maintained as the single source of truth for Israeli MCPs to avoid duplication.
 
 ## Websites
 
@@ -74,7 +78,7 @@ For Israeli MCP servers usable with Claude and Claude Code, see the main index: 
 
 ## Related
 
-- [Israeli-AI-Tools-And-Utilities](https://github.com/danielrosehill/Israeli-AI-Tools-And-Utilities) — broader index of Israeli AI tools, MCP servers, and agent skills.
+- [Israeli-AI-Tools-And-Utilities](https://github.com/danielrosehill/Israeli-AI) — broader index of Israeli AI tools, MCP servers, and agent skills.
 - [awesome-agent-skills-israel](https://github.com/alexpolonsky/awesome-agent-skills-israel) — curated awesome list of Israeli Agent Skills.
 - [AI-Resource-Maps](https://github.com/danielrosehill/AI-Resource-Maps) — Daniel's broader collection of AI resource maps and indices.
 
